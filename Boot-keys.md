@@ -28,3 +28,9 @@ Pressing the "E" key will prevent IRQs from ever being enabled. This is used to 
 
 ### Side-effects
 * IRQs are disabled, so the mouse cursor will not work and other functions that need IRQs to function (such as the PIT) will not work.
+
+## Boot into generic external binary
+Pressing the "A" key will boot into the generic external binary. This is a binary file located in `external_objs/`.
+
+### Side-effects
+* The kernel / OS has absolutely no control on what the external binary does. It can access kernel functions all it likes, so don't build with external binaries coming from untrusted sources.
